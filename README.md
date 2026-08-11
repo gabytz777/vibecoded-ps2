@@ -127,3 +127,14 @@ project's source and/or documentation.
 - The mouse protocol is the standard 3-byte stream mode (no IntelliMouse
   wheel extensions). `dy` is pre-negated so positive = down on screen.
 - Everything is polling-friendly: no allocation, no lazy init in handlers.
+
+## Pairs with
+
+- [vibecoded-desktop](https://github.com/gabytz777/vibecoded-desktop) — the
+  win9x-style desktop environment that consumes these drivers' key and mouse
+  event types straight from this crate
+- [vibecoded-ac97](https://github.com/gabytz777/vibecoded-ac97) — the AC'97
+  audio driver
+- [vibecodedos](https://github.com/gabytz777/vibecodedkernelultramaxlooksmaxxing) —
+  the kernel these drivers were extracted from, where they drive the GUI
+  desktop, terminal and every text box
