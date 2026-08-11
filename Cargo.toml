@@ -1,0 +1,11 @@
+[package]
+name = "vibecoded-ps2"
+version = "0.1.0"
+edition = "2024"
+description = "Standalone PS/2 keyboard & mouse drivers for no_std x86_64 kernels (QEMU '-machine q35' default)"
+
+# Freestanding: no_std, no libc. Interrupt handlers and the event queues are
+# allocation-free; only the optional log hook formats strings at runtime.
+[dependencies]
+x86_64 = "0.15.2"
+spin = "0.9.8"
